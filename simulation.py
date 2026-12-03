@@ -226,7 +226,7 @@ def run_dead_time_study(
         observed_rate = accepted_count / total_time
       
         # Total incident rate used as the theoretical input
-        incident_rate = source_rate + background_rate
+        incident_rate = incident_count / total_time
 
         # Theoretical recorded rate for a non-paralyzable detector
         theoretical_rate = incident_rate / (

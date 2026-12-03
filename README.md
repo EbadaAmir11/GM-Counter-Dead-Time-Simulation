@@ -134,6 +134,7 @@ The results demonstrate a gradual decrease in accepted events and recorded count
 - **Python 3** – Simulation and data analysis
 - **NumPy** – Numerical operations and random event generation
 - **Pandas** – Experimental data handling
+- **SciPy** –  (scipy.stats) – Theoretical Poisson and Gaussian       distribution calculations
 - **Matplotlib** – Statistical plots and visualization
 
 ## 7. Project Structure
@@ -163,7 +164,7 @@ GM-Counter-Dead-Time-Simulation/
 2. Install the required libraries:
 
 ```bash
-pip install numpy pandas matplotlib openpyxl
+pip install numpy pandas matplotlib scipy openpyxl
 ```
 
 3. Download or clone this repository.
